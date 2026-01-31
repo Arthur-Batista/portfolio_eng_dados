@@ -1,0 +1,504 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Arthur Batista - Engenheiro de Dados especializado em pipelines de ingestão, ETL e analytics engineering">
+    <meta name="keywords" content="Data Engineer, ETL, Python, SQL, DuckDB, Airflow, Data Pipeline">
+    <meta name="author" content="Arthur Batista Borges">
+    
+    <title>Arthur Batista - Engenheiro de Dados</title>
+    
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;600;700&family=Newsreader:ital,wght@0,400;0,600;1,400&display=swap" rel="stylesheet">
+    
+    <!-- Styles -->
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <div class="container">
+        <!-- ==================== HEADER ==================== -->
+        <header>
+            <div class="header-content">
+                <div class="header-text">
+                    <h1>Arthur<br>Batista</h1>
+                    <p class="subtitle">Engenheiro de Dados | Ingestão e Analytics</p>
+                    <p class="location">📍 Salvador, Bahia, Brasil</p>
+                    <p class="bio">
+                        Estudante de Ciência da Computação na UFBA, especializado em construir pipelines de ingestão e processamento de dados escaláveis. Transformo fontes de dados não estruturadas em data products confiáveis que geram impacto mensurável no negócio.
+                    </p>
+                    <div class="contact-links">
+                        <a href="mailto:arthurbat12.as@gmail.com">✉ Email</a>
+                        <a href="https://linkedin.com/in/arthur-batista12" target="_blank" rel="noopener">💼 LinkedIn</a>
+                        <a href="https://github.com/arthur-batista" target="_blank" rel="noopener">💻 GitHub</a>
+                    </div>
+                </div>
+                <div class="stats">
+                    <div class="stat-card">
+                        <div class="number">99%</div>
+                        <div class="label">Ganho Produtividade</div>
+                    </div>
+                    <div class="stat-card">
+                        <div class="number">4+</div>
+                        <div class="label">Projetos Entregues</div>
+                    </div>
+                    <div class="stat-card">
+                        <div class="number">2027</div>
+                        <div class="label">Graduação UFBA</div>
+                    </div>
+                </div>
+            </div>
+        </header>
+
+        <!-- ==================== IMPACT BANNER ==================== -->
+        <div class="impact-banner fade-in-section">
+            <h3>Engenharia de Dados em Produção</h3>
+            <div class="impact-grid">
+                <div class="impact-item">
+                    <div class="metric">4 Pipelines</div>
+                    <div class="description">Ingestão e processamento em produção</div>
+                </div>
+                <div class="impact-item">
+                    <div class="metric">DuckDB + Pandas</div>
+                    <div class="description">Processamento analítico de alto volume</div>
+                </div>
+                <div class="impact-item">
+                    <div class="metric">Data Quality</div>
+                    <div class="description">Validação e governança em cada etapa</div>
+                </div>
+            </div>
+        </div>
+
+        <!-- ==================== EXPERIENCE ==================== -->
+        <section class="fade-in-section">
+            <h2 class="section-header">Experiência</h2>
+            
+            <div class="experience-item">
+                <div class="experience-header">
+                    <div class="experience-title">
+                        <h3>Engenheiro de Dados e Analytics</h3>
+                        <p class="company">Neoenergia • Monitoramento da Receita</p>
+                    </div>
+                    <div class="experience-date">Fev 2025 – Atual</div>
+                </div>
+                <ul>
+                    <li>Construí <strong>4 pipelines de ingestão e processamento</strong> em produção que processam dados de 5 distribuidoras (Coelba, Cosern, Elektro, Pernambuco, Brasília), impactando operações em escala nacional</li>
+                    <li>Desenvolvi pipeline de ingestão de fontes governamentais não estruturadas com Python e Playwright, implementando <strong>validação de qualidade</strong> e processamento paralelo que reduz latência em 99% (de 3-5 min/registro para 30 registros/min)</li>
+                    <li>Implementei solução ETL que processa <strong>milhões de registros</strong> do Cadastro Único com DuckDB, reduzindo tempo de execução de 12 horas para 45 minutos através de consultas analíticas otimizadas em memória</li>
+                    <li>Criei pipeline orquestrado de extração de data products do SAP BW com execução programada 2x/dia, garantindo <strong>idempotência</strong> através de verificação de estado e disponibilizando tabelas analíticas prontas no início do expediente</li>
+                    <li>Desenvolvi sistema de integração SAP com cruzamento de bases financeiras, implementando <strong>validação automática de integridade</strong> e reduzindo processo de horas para 5 minutos</li>
+                </ul>
+            </div>
+
+            <div class="experience-item">
+                <div class="experience-header">
+                    <div class="experience-title">
+                        <h3>Desenvolvedor Full-stack (Trainee)</h3>
+                        <p class="company">InfoJr UFBA</p>
+                    </div>
+                    <div class="experience-date">Abr 2024 – Jul 2024</div>
+                </div>
+                <ul>
+                    <li>Atuei no desenvolvimento de aplicações full-stack em ambiente ágil, focando na integração eficiente entre Back-end e Banco de Dados</li>
+                    <li>Colaborei na modelagem de dados e implementação de funcionalidades, garantindo boas práticas de versionamento com Git e trabalho em equipe</li>
+                </ul>
+            </div>
+        </section>
+
+        <!-- ==================== FEATURED PROJECTS ==================== -->
+        <section class="fade-in-section">
+            <h2 class="section-header">Projetos em Destaque</h2>
+            
+            <!-- Project 1: CadÚnico Pipeline -->
+            <div class="featured-project">
+                <span class="featured-badge">Produção</span>
+                <h3>Pipeline de Ingestão - Dados Governamentais CadÚnico</h3>
+                
+                <div class="project-meta">
+                    <div class="project-meta-item">
+                        <span>Categoria:</span> Data Ingestion • ETL
+                    </div>
+                    <div class="project-meta-item">
+                        <span>Status:</span> Em Produção
+                    </div>
+                    <div class="project-meta-item">
+                        <span>Alcance:</span> 5 Distribuidoras
+                    </div>
+                </div>
+
+                <p class="description">
+                    Pipeline de ingestão para captura massiva de dados de fontes governamentais não estruturadas, permitindo análise de elegibilidade para benefícios sociais em escala. O sistema processa consultas de CPFs e códigos familiares, extraindo e estruturando informações como NIS, situação cadastral, renda per capita e dados de contato com validação de qualidade em cada etapa.
+                </p>
+
+                <div class="challenge-solution">
+                    <h4>🎯 Desafio de Engenharia</h4>
+                    <p>
+                        Criar pipeline robusto para ingestão de fonte sem API estruturada, com alta latência e instabilidade. O portal implementou autenticação dinâmica (CAPTCHA) que quebrava abordagens tradicionais de automação, exigindo solução que balanceasse segurança e throughput.
+                    </p>
+                </div>
+
+                <div class="challenge-solution">
+                    <h4>💡 Arquitetura Implementada</h4>
+                    <p>
+                        Desenvolvi pipeline híbrido com autenticação manual one-time e ingestão automatizada subsequente. Implementei <strong>processamento paralelo com 5 workers simultâneos</strong>, esperas adaptativas para elementos dinâmicos, <strong>validação automática de completude e integridade</strong> dos dados extraídos, e integração com API do Banco Central para enriquecimento (atualização de salário mínimo). O pipeline é <strong>idempotente</strong> - execuções múltiplas não geram duplicatas, apenas complementam dados faltantes.
+                    </p>
+                </div>
+
+                <div class="architecture-diagram">
+                    <div class="diagram-title">Arquitetura do Pipeline</div>
+                    <div class="flow-diagram">
+                        <div class="flow-box">Source<br>Planilha CPFs</div>
+                        <div class="flow-arrow">→</div>
+                        <div class="flow-box">Ingestion<br>Playwright (5x)</div>
+                        <div class="flow-arrow">→</div>
+                        <div class="flow-box">Validation<br>Data Quality</div>
+                        <div class="flow-arrow">→</div>
+                        <div class="flow-box">Enrichment<br>API Bacen</div>
+                        <div class="flow-arrow">→</div>
+                        <div class="flow-box">Storage<br>Excel/CSV</div>
+                    </div>
+                </div>
+
+                <div class="results-grid">
+                    <div class="result-card">
+                        <div class="value">99%</div>
+                        <div class="label">Redução de Latência</div>
+                    </div>
+                    <div class="result-card">
+                        <div class="value">30/min</div>
+                        <div class="label">Throughput (registros)</div>
+                    </div>
+                    <div class="result-card">
+                        <div class="value">100%</div>
+                        <div class="label">Data Quality Score</div>
+                    </div>
+                </div>
+
+                <div class="tech-stack">
+                    <span class="tech-tag">Python</span>
+                    <span class="tech-tag">Playwright</span>
+                    <span class="tech-tag">Pandas</span>
+                    <span class="tech-tag">API Integration</span>
+                    <span class="tech-tag">Parallel Processing</span>
+                    <span class="tech-tag">Data Validation</span>
+                </div>
+            </div>
+
+            <!-- Project 2: ETL Analytics -->
+            <div class="featured-project">
+                <span class="featured-badge">Produção</span>
+                <h3>Pipeline ETL - Analytics de Elegibilidade Social</h3>
+                
+                <div class="project-meta">
+                    <div class="project-meta-item">
+                        <span>Categoria:</span> ETL • Analytics Engineering
+                    </div>
+                    <div class="project-meta-item">
+                        <span>Status:</span> Em Produção
+                    </div>
+                    <div class="project-meta-item">
+                        <span>Volume:</span> Milhões de Registros
+                    </div>
+                </div>
+
+                <p class="description">
+                    Pipeline ETL completo para cruzamento de dados do Cadastro Único com códigos IBGE, gerando tabelas analíticas de elegibilidade para tarifa social. Processa volumes massivos de dados públicos com alta performance, produzindo data products estruturados por distribuidora.
+                </p>
+
+                <div class="challenge-solution">
+                    <h4>🎯 Desafio de Engenharia</h4>
+                    <p>
+                        Processar datasets que excedem capacidade de RAM (dezenas de GB) usando ferramentas convencionais. O processo manual levava 12 horas, era propenso a erros humanos e não garantia reprodutibilidade. Necessidade de arquitetura escalável sem infraestrutura complexa.
+                    </p>
+                </div>
+
+                <div class="challenge-solution">
+                    <h4>💡 Arquitetura Implementada</h4>
+                    <p>
+                        Implementei pipeline com <strong>DuckDB como engine analítico</strong>, permitindo consultas SQL em memória com alta performance mesmo em datasets > RAM. Desenvolvi <strong>processamento incremental com validação de schema</strong> automática, garantindo data quality. Pipeline implementa <strong>idempotência completa</strong> - execuções repetidas não duplicam dados, apenas atualizam deltas. Interface GUI com Tkinter permite parametrização por usuários não-técnicos. Output estruturado gera data products padronizados por empresa.
+                    </p>
+                </div>
+
+                <div class="architecture-diagram">
+                    <div class="diagram-title">Arquitetura do Pipeline ETL</div>
+                    <div class="flow-diagram">
+                        <div class="flow-box">Extract<br>CadÚnico (GB)</div>
+                        <div class="flow-arrow">→</div>
+                        <div class="flow-box">Transform<br>DuckDB SQL</div>
+                        <div class="flow-arrow">→</div>
+                        <div class="flow-box">Join<br>Códigos IBGE</div>
+                        <div class="flow-arrow">→</div>
+                        <div class="flow-box">Validate<br>Data Quality</div>
+                        <div class="flow-arrow">→</div>
+                        <div class="flow-box">Load<br>Tabelas Analíticas</div>
+                    </div>
+                </div>
+
+                <div class="results-grid">
+                    <div class="result-card">
+                        <div class="value">93%</div>
+                        <div class="label">Redução Latência</div>
+                    </div>
+                    <div class="result-card">
+                        <div class="value">12h → 45min</div>
+                        <div class="label">Tempo Processamento</div>
+                    </div>
+                    <div class="result-card">
+                        <div class="value">Milhões</div>
+                        <div class="label">Records/Execução</div>
+                    </div>
+                    <div class="result-card">
+                        <div class="value">100%</div>
+                        <div class="label">Reprodutibilidade</div>
+                    </div>
+                </div>
+
+                <div class="tech-stack">
+                    <span class="tech-tag">Python</span>
+                    <span class="tech-tag">DuckDB</span>
+                    <span class="tech-tag">Pandas</span>
+                    <span class="tech-tag">SQL</span>
+                    <span class="tech-tag">ETL</span>
+                    <span class="tech-tag">Schema Validation</span>
+                </div>
+            </div>
+
+            <!-- Other Projects Grid -->
+            <div class="projects-grid">
+                <div class="project-card">
+                    <span class="project-tag">Data Products • Orchestration</span>
+                    <h3>Pipeline Orquestrado - Data Products SAP</h3>
+                    <p>
+                        Pipeline de ingestão programada para extração de tabelas analíticas do SAP BW, com execução 2x ao dia e verificação de estado para garantir idempotência. Sistema de orquestração configurável permite definir periodicidade, responsáveis e regras de negócio por data product.
+                    </p>
+                    <p>
+                        <strong>Engenharia:</strong> Implementa logging estruturado com capturas de tela para debugging, organização hierárquica de outputs e validação de completude pré-entrega. Pipeline resiliente com retry automático e alertas para falhas críticas.
+                    </p>
+                    <div class="tech-stack">
+                        <span class="tech-tag">Python</span>
+                        <span class="tech-tag">Playwright</span>
+                        <span class="tech-tag">Orchestration</span>
+                        <span class="tech-tag">Idempotency</span>
+                    </div>
+                </div>
+
+                <div class="project-card">
+                    <span class="project-tag">Analytics Engineering</span>
+                    <h3>Pipeline Analítico - Processos SAP HANA</h3>
+                    <p>
+                        Pipeline de analytics engineering para extração, transformação e análise de processos financeiros via integração SAP HANA. Interface permite execução parametrizada por usuários não-técnicos, com validação de schema e geração de tabelas analíticas em Excel.
+                    </p>
+                    <p>
+                        <strong>Data Quality:</strong> Validação automática de integridade referencial, detecção de anomalias e garantia de consistência entre fontes. Redução de 90%+ no tempo de geração de analytics (horas → 5 minutos).
+                    </p>
+                    <div class="tech-stack">
+                        <span class="tech-tag">Python</span>
+                        <span class="tech-tag">SAP GUI Scripting</span>
+                        <span class="tech-tag">SAP HANA</span>
+                        <span class="tech-tag">Data Quality</span>
+                    </div>
+                </div>
+
+                <div class="project-card">
+                    <span class="project-tag">Big Data • Open Source</span>
+                    <h3>Pipeline ETL - Dados Públicos CNPJ</h3>
+                    <p>
+                        Pipeline completo para processar dezenas de gigabytes dos dados públicos de CNPJ da Receita Federal. Utiliza DuckDB como engine analítico para transformar e estruturar milhões de registros, superando limitações de memória local através de processamento columnar.
+                    </p>
+                    <p>
+                        <strong>Destaques:</strong> Interface CLI para consultas ad-hoc, geração de data marts regionais e processamento incremental com validação de schema. Demonstra capacidade de trabalhar com volumes Big Data em ambiente resource-constrained.
+                    </p>
+                    <div class="tech-stack">
+                        <span class="tech-tag">Python</span>
+                        <span class="tech-tag">DuckDB</span>
+                        <span class="tech-tag">Pandas</span>
+                        <span class="tech-tag">CLI</span>
+                        <span class="tech-tag">ETL</span>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- ==================== LAB PROJECTS ==================== -->
+        <section class="fade-in-section">
+            <h2 class="section-header">Lab • Projetos de Estudo</h2>
+            
+            <div class="featured-project">
+                <span class="featured-badge">Lab</span>
+                <h3>Modern Data Stack Lab: Processamento Distribuído de Dados Públicos</h3>
+                
+                <div class="project-meta">
+                    <div class="project-meta-item">
+                        <span>Stack:</span> Airflow • Docker • PySpark
+                    </div>
+                    <div class="project-meta-item">
+                        <span>Objetivo:</span> Aprendizado de Orquestração
+                    </div>
+                    <div class="project-meta-item">
+                        <span>Volume:</span> Dados CNPJ (Dezenas de GB)
+                    </div>
+                </div>
+
+                <p class="description">
+                    Ambiente de laboratório para experimentação com Modern Data Stack, utilizando dados públicos de CNPJ para simular pipeline de produção em larga escala. O projeto demonstra conhecimento prático em orquestração de workflows, conteinerização e processamento distribuído.
+                </p>
+
+                <div class="challenge-solution">
+                    <h4>🎯 Objetivo do Lab</h4>
+                    <p>
+                        Construir pipeline completo usando ferramentas modernas de engenharia de dados: Apache Airflow para orquestração, Docker Compose para infraestrutura local, e PySpark para transformações distribuídas. O objetivo é demonstrar capacidade de trabalhar com arquiteturas escaláveis mesmo sem acesso a cloud providers.
+                    </p>
+                </div>
+
+                <div class="challenge-solution">
+                    <h4>💡 Arquitetura Implementada</h4>
+                    <p>
+                        <strong>Infraestrutura:</strong> Docker Compose orchestrando containers Airflow (webserver, scheduler, worker) + PostgreSQL (metadata) + PySpark standalone cluster. <strong>DAG Airflow:</strong> Pipeline com tasks de download incremental, validação de schema, transformações PySpark (agregações, joins, deduplicação) e geração de data marts por região. <strong>Processamento:</strong> PySpark distribui carga em múltiplos executors, processando partições de dados em paralelo. <strong>Monitoramento:</strong> Airflow UI para rastreamento de execuções, logs estruturados e alertas de falha.
+                    </p>
+                </div>
+
+                <div class="architecture-diagram">
+                    <div class="diagram-title">Modern Data Stack Architecture</div>
+                    <div class="flow-diagram">
+                        <div class="flow-box">Airflow<br>Orchestrator</div>
+                        <div class="flow-arrow">→</div>
+                        <div class="flow-box">PySpark<br>Distributed</div>
+                        <div class="flow-arrow">→</div>
+                        <div class="flow-box">Transform<br>Partitioned</div>
+                        <div class="flow-arrow">→</div>
+                        <div class="flow-box">Validate<br>Data Quality</div>
+                        <div class="flow-arrow">→</div>
+                        <div class="flow-box">Data Marts<br>Regionais</div>
+                    </div>
+                </div>
+
+                <div class="results-grid">
+                    <div class="result-card">
+                        <div class="value">Docker</div>
+                        <div class="label">Containerização</div>
+                    </div>
+                    <div class="result-card">
+                        <div class="value">Airflow</div>
+                        <div class="label">Orquestração</div>
+                    </div>
+                    <div class="result-card">
+                        <div class="value">PySpark</div>
+                        <div class="label">Processamento Distribuído</div>
+                    </div>
+                </div>
+
+                <div class="tech-stack">
+                    <span class="tech-tag">Apache Airflow</span>
+                    <span class="tech-tag">Docker Compose</span>
+                    <span class="tech-tag">PySpark</span>
+                    <span class="tech-tag">PostgreSQL</span>
+                    <span class="tech-tag">DAG Design</span>
+                    <span class="tech-tag">Data Partitioning</span>
+                </div>
+            </div>
+
+            <p style="color: var(--text-dim); font-size: 0.95rem; margin-top: 2rem; font-style: italic;">
+                💡 <strong>Nota:</strong> Este projeto Lab demonstra preparação para trabalhar com stacks modernos de engenharia de dados mesmo sem experiência prévia em produção com essas ferramentas. Representa capacidade de aprendizado autodidata e compreensão de arquiteturas escaláveis.
+            </p>
+        </section>
+
+        <!-- ==================== SKILLS ==================== -->
+        <section class="fade-in-section">
+            <h2 class="section-header">Habilidades Técnicas</h2>
+            
+            <div class="skills-grid">
+                <div class="skill-category">
+                    <h3>Linguagens & Core</h3>
+                    <div class="skill-list">
+                        <span class="skill-item">Python</span>
+                        <span class="skill-item">SQL</span>
+                    </div>
+                </div>
+
+                <div class="skill-category">
+                    <h3>Data Engineering</h3>
+                    <div class="skill-list">
+                        <span class="skill-item">ETL Pipelines</span>
+                        <span class="skill-item">Data Ingestion</span>
+                        <span class="skill-item">DuckDB</span>
+                        <span class="skill-item">Pandas</span>
+                        <!-- <span class="skill-item">Schema Validation</span> -->
+                        <span class="skill-item">Data Quality</span>
+                        <!-- <span class="skill-item">Idempotency</span> -->
+                    </div>
+                </div>
+
+                <div class="skill-category">
+                    <h3>Orquestração & DevOps</h3>
+                    <div class="skill-list">
+                        <span class="skill-item">Apache Airflow</span>
+                        <span class="skill-item">Docker</span>
+                        <span class="skill-item">Docker Compose</span>
+                        <span class="skill-item">Git</span>
+                        <span class="skill-item">Linux</span>
+                    </div>
+                </div>
+
+                <div class="skill-category">
+                    <h3>Big Data & Distributed</h3>
+                    <div class="skill-list">
+                        <span class="skill-item">PySpark</span>
+                        <!-- <span class="skill-item">Partitioning</span> -->
+                        <span class="skill-item">Parallel Processing</span>
+                        <span class="skill-item">AWS S3</span>
+                    </div>
+                </div>
+
+                <!-- <div class="skill-category">
+                    <h3>Analytics Engineering</h3>
+                    <div class="skill-list">
+                        <span class="skill-item">Data Modeling</span>
+                        <span class="skill-item">Data Products</span>
+                        <span class="skill-item">Power BI</span>
+                        <span class="skill-item">Analytical Tables</span>
+                    </div>
+                </div> -->
+
+                <div class="skill-category">
+                    <h3>Integrações & Sources</h3>
+                    <div class="skill-list">
+                        <span class="skill-item">SAP GUI Scripting</span>
+                        <span class="skill-item">SAP HANA</span>
+                        <span class="skill-item">API REST</span>
+                        <span class="skill-item">Playwright</span>
+                        <span class="skill-item">Web Data Extraction</span>
+                    </div>
+                </div>
+
+                <div class="skill-category">
+                    <h3>Práticas & Metodologias</h3>
+                    <div class="skill-list">
+                        <span class="skill-item">Data Governance</span>
+                        <span class="skill-item">Logging & Monitoring</span>
+                        <span class="skill-item">Error Handling</span>
+                        <span class="skill-item">Desenvolvimento Ágil</span>
+                    </div>
+                </div>
+
+                <div class="skill-category">
+                    <h3>Idiomas</h3>
+                    <div class="skill-list">
+                        <span class="skill-item">Português (Nativo)</span>
+                        <span class="skill-item">Inglês (Avançado)</span>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- ==================== FOOTER ==================== -->
+        <footer>
+            <p>© 2025 Arthur Batista Borges • Desenvolvido com cuidado e dedicação aos dados</p>
+        </footer>
+    </div>
+
+    <!-- Scripts -->
+    <script src="js/main.js"></script>
+</body>
+</html>
